@@ -1,0 +1,49 @@
+.container {
+max-width: 700px;
+margin: 40px auto;
+padding: 24px;
+border-radius: 16px;
+background: #1f2937;
+color: white;
+box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+h1 {
+text-align: center;
+margin-bottom: 24px;
+}
+textarea {
+width: 100%;
+border: none;
+border-radius: 12px;
+padding: 16px;
+font-family: monospace;
+resize: none;
+margin-bottom: 16px;
+}
+button {
+width: 100%;
+padding: 14px;
+border: none;
+border-radius: 12px;
+background: #3b82f6;
+color: white;
+font-size: 16px;
+cursor: pointer;
+}
+.result {
+margin-top: 20px;
+padding: 16px;
+border-radius: 12px;
+text-align: center;
+font-weight: bold;
+}
+.mutant {
+background: #166534;
+}
+.human {
+background: #7f1d1d;
+}
+.error {
+margin-top: 16px;
+color: #fca5a5;
+}

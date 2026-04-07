@@ -1,0 +1,16 @@
+<div class="container">
+  <h1>Detector de ADN Mutante</h1>
+  <textarea [(ngModel)]="dnaInput" rows="8" placeholder="Ingrese una fila por
+línea&#10;Ejemplo:&#10;ATGCGA&#10;CAGTGC&#10;TTATGT">
+</textarea>
+  <button (click)="validateDna()">
+    Validar ADN
+  </button>
+  <div *ngIf="result !== null" class="result" [ngClass]="result ?
+'mutant' : 'human'">
+    {{ result ? ' Es mutante' : ' No es mutante' }}
+  </div>
+  <div *ngIf="error" class="error">
+    {{ error }}
+  </div>
+</div>
